@@ -12,3 +12,6 @@ cp pastry-index.html pastry-public/index.html
 
 # Beauty demos share the existing static host.
 if [ -d beauty ]; then cp -R beauty pastry-public/; fi
+
+# Photography demos share the existing static host.
+cp -R photo-studios pastry-public/
