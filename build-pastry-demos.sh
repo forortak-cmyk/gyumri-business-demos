@@ -15,3 +15,6 @@ if [ -d beauty ]; then cp -R beauty pastry-public/; fi
 
 # Photography demos share the existing static host.
 cp -R photo-studios pastry-public/
+
+# Armenian business demos share the existing static host.
+cp -R armenia-demos pastry-public/
